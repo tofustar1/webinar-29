@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+
+
+<script>
+  const numbers = [10, 20, 30, 40, 50, 100, 20, 50, 100];
+  const uniqueNumbersArr = Array.from(new Set(numbers));
+
+  console.log(uniqueNumbersArr);
+
+  const setObj = new Set();
+
+  setObj.add(10);
+  setObj.add(20);
+  setObj.add(30);
+  setObj.add(10);
+
+  console.log(setObj);
+  console.log(setObj.has(100));
+
+  setObj.delete(20);
+
+  console.log(setObj);
+
+  console.log(setObj.size);
+
+  setObj.clear()
+
+  console.log(setObj);
+</script>
+</body>
+</html>

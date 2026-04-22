@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+
+<script>
+  const numbers = [10, 20, 30, 40, 50, 100];
+  // let sum = 0;
+  // for (let i = 0; i < numbers.length; i++) {
+  //   sum += numbers[i];
+  // }
+  //
+  // console.log(sum);
+
+  const sum = numbers.reduce((acc, num) => acc + num, 0);
+  console.log(sum);
+
+  // let countApple = 0;
+  // let countBanana = 0;
+  // let countPear = 0;
+
+  // const countOfFruits = {
+  //   banana: 0,
+  //   apple: 0,
+  //   pear: 0,
+  // };
+
+  // for (let i = 0; i < fruits.length; i++) {
+  //   switch(fruits[i]) {
+  //     case 'banana':
+  //       countOfFruits.banana++;
+  //       break;
+  //     case 'apple':
+  //       countOfFruits.apple++;
+  //       break;
+  //     case 'pear':
+  //       countOfFruits.pear++;
+  //       break;
+  //     default:
+  //       break;
+  //   }
+  // }
+
+  // console.log('Яблоки', countApple);
+  // console.log('Персики', countPear);
+  // console.log('Бананы', countBanana);
+
+  // console.log(countOfFruits);
+
+  const fruits = [
+    'banana', 'apple', 'pear', 'apple', 'banana', 'apple',
+    'watermelon', 'pear', 'strawberry', 'apple', 'watermelon',
+    'banana', 'apple', 'pear', 'apple', 'banana', 'apple',
+    'cherry', 'watermelon', 'pear', 'strawberry', 'apple',
+  ];
+
+  // const countOfFruits = fruits.reduce((acc, fruit) => {
+  //   if (!acc[fruit]) {
+  //     acc[fruit] = 1;
+  //   } else {
+  //     acc[fruit]++;
+  //   }
+  //
+  //   return acc;
+  // }, {});
+
+  const countOfFruits = fruits.reduce((acc, fruit) => {
+     acc[fruit] = (acc[fruit] || 0) + 1;
+    return acc;
+  }, {});
+
+  console.log(countOfFruits);
+
+</script>
+</body>
+</html>
